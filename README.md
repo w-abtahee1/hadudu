@@ -12,3 +12,7 @@ Plain HTML and JavaScript with three.js: nothing to build. It uses JavaScript mo
 - `assets/`: players, faces and movement data
 
 Credits to keep: `CREDITS.txt`.
+
+## Updating
+
+Every change on the `main` branch goes live by itself through Vercel. A change on any other branch gets its own preview link, so it can be checked first. Do not drop a zip into Vercel any more: the next update from GitHub would replace it.
