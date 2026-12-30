@@ -1,0 +1,4 @@
+Bodies and faces: MakeHuman base mesh and targets (CC0).
+Movement: the data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. BVH conversion by Bruce Hahne.
+3D engine: three.js (MIT). Fonts: Baloo Da 2 and Hind Siliguri (SIL Open Font License).
+Finding other players: PeerJS (MIT).
